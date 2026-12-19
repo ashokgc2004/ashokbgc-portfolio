@@ -1,0 +1,16 @@
+{
+  "email": "ashokgc2004@gmail.com",
+  "website": "https://ashokbgc.com.np",
+  "socials": [
+    {
+      "label": "rankmeetup.net",
+      "url": "https://rankmeetup.net",
+      "logo": "globe"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/ashokgc2004",
+      "logo": "github"
+    }
+  ]
+}

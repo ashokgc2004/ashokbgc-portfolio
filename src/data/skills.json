@@ -1,0 +1,67 @@
+{
+  "marquee": [
+    { "id": "ghl", "name": "GoHighLevel CRM" },
+    { "id": "wordpress", "name": "WordPress" },
+    { "id": "cloudflare", "name": "Cloudflare Pages" },
+    { "id": "ai", "name": "AI Agent Automation" },
+    { "id": "figma", "name": "UI/UX Design" },
+    { "id": "react", "name": "React" },
+    { "id": "tailwind", "name": "Tailwind CSS" },
+    { "id": "html5", "name": "HTML5 & CSS3" },
+    { "id": "dns", "name": "DNS & Servers" }
+  ],
+  "categories": [
+    {
+      "id": "crm-automation",
+      "logo": "ghl",
+      "accent": "emerald",
+      "title": "CRM & AI Automation",
+      "description": "End-to-end GoHighLevel pipelines, automated follow-ups, webhook routing, and AI agent workflows.",
+      "items": [
+        "GoHighLevel (GHL) CRM",
+        "AI Agent Automation",
+        "Pipeline & Funnel Logic",
+        "Lead Nurture & Webhooks"
+      ]
+    },
+    {
+      "id": "web-uiux",
+      "logo": "wordpress",
+      "accent": "sky",
+      "title": "WordPress, Web & UI/UX",
+      "description": "Conversion-first landing pages, responsive layouts, and clean interface design wired to CRM.",
+      "items": [
+        "WordPress Landing Pages",
+        "UI/UX Visual Design",
+        "HTML5 & CSS3",
+        "React Interfaces"
+      ]
+    },
+    {
+      "id": "ai-dev",
+      "logo": "ai",
+      "accent": "violet",
+      "title": "AI-Assisted Engineering",
+      "description": "Directing modern AI coding agents to replicate reference designs 1:1 and ship full web apps fast.",
+      "items": [
+        "AI-Agent Full-Stack Builds",
+        "1:1 UI Replication",
+        "Modular JSON Architecture",
+        "Rapid Prototyping"
+      ]
+    },
+    {
+      "id": "infra-dns",
+      "logo": "cloudflare",
+      "accent": "amber",
+      "title": "Cloudflare, DNS & Servers",
+      "description": "Domain routing, DNS configuration, SSL security, and lightning-fast edge deployments.",
+      "items": [
+        "Cloudflare Pages & CDN",
+        "DNS & Domain Records",
+        "Server & Hosting Setup",
+        "SSL & Speed Optimization"
+      ]
+    }
+  ]
+}

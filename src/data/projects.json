@@ -1,0 +1,68 @@
+{
+  "items": [
+    {
+      "id": "gym-management-capj356",
+      "mockup": "gym",
+      "title": "Gym Management & Membership System",
+      "badge": "BCA 6th Sem • CAPJ356",
+      "category": "AI-Assisted Full-Stack Web App",
+      "summary": "Complete gym operations platform built for TU 6th-semester defense and local gyms in Chitwan — featuring role-based access, Nepali payment ledgers, and smart fitness calculations.",
+      "highlights": [
+        "Admin, Trainer & Member role-based dashboards",
+        "Cash, eSewa, Khalti & Fonepay payment tracking",
+        "5-day expiry alerts + BMR/TDEE/Macro calculator"
+      ],
+      "tags": ["React", "Tailwind CSS", "UI/UX", "AI-Assisted Build"],
+      "liveUrl": "",
+      "repoUrl": ""
+    },
+    {
+      "id": "ghl-crm-automation",
+      "mockup": "crm",
+      "title": "GoHighLevel CRM & Lead Pipeline",
+      "badge": "CRM • rankmeetup.net",
+      "category": "CRM & Workflow Automation",
+      "summary": "High-converting GoHighLevel CRM architecture with automated SMS/email follow-up sequences, calendar booking triggers, and real-time pipeline visibility.",
+      "highlights": [
+        "Multi-stage lead capture & instant auto-nurture",
+        "Webhook sync between landing pages & CRM",
+        "Automated appointment reminders & follow-ups"
+      ],
+      "tags": ["GoHighLevel", "CRM Automation", "Webhooks", "Funnels"],
+      "liveUrl": "https://rankmeetup.net",
+      "repoUrl": ""
+    },
+    {
+      "id": "wordpress-crm-landing",
+      "mockup": "wordpress",
+      "title": "WordPress High-Converting Landing Pages",
+      "badge": "WordPress & UI/UX",
+      "category": "Landing Pages & Edge Hosting",
+      "summary": "Fast, mobile-first WordPress landing pages crafted for conversion and directly connected to CRM pipelines, custom forms, and Cloudflare DNS.",
+      "highlights": [
+        "Clean visual hierarchy with 1:1 design fidelity",
+        "Direct CRM lead capture & tracking integration",
+        "Cloudflare DNS & fast global page loads"
+      ],
+      "tags": ["WordPress", "UI/UX", "HTML/CSS", "Cloudflare DNS"],
+      "liveUrl": "",
+      "repoUrl": ""
+    },
+    {
+      "id": "ai-agent-systems",
+      "mockup": "ai",
+      "title": "AI Agent Workflow & Web Systems",
+      "badge": "AI Automation",
+      "category": "AI Agents & Modern Web",
+      "summary": "Combining AI coding agents and automation systems to turn ideas or reference sites into fast, modular, Cloudflare-hosted web experiences.",
+      "highlights": [
+        "Modular JSON-driven content architecture",
+        "Rapid 1:1 visual replication & prototyping",
+        "Zero-cost Cloudflare Pages instant deployment"
+      ],
+      "tags": ["AI Agents", "Cloudflare Pages", "Automation", "GSAP"],
+      "liveUrl": "https://ashokbgc.com.np",
+      "repoUrl": ""
+    }
+  ]
+}

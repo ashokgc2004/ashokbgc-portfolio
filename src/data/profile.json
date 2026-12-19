@@ -1,0 +1,66 @@
+{
+  "name": "Ashok Bahadur GC",
+  "firstName": "Ashok",
+  "handle": "@ashokbgc",
+  "domain": "ashokbgc.com.np",
+  "status": "Available for CRM, Automation & Web Projects",
+  "eyebrow": "CRM Expert • Automation Expert • AI Web Builder",
+  "headline": "CRM & Automation Expert. We automate your website & workflows.",
+  "subheadline": "High-level GoHighLevel (GHL) CRM & automation specialist at rankmeetup.net and BCA 6th Semester student in Nepal. I automate websites, craft conversion-focused WordPress & UI/UX designs, and ship complete web apps using AI coding agents.",
+  "location": "Khairahani-5, Chitwan, Nepal",
+  "shortLocation": "Chitwan, Nepal",
+  "images": {
+    "hero": "/images/ashok-hero-cutout.jpg",
+    "pro": "/images/ashok-pro.jpg",
+    "style": "/images/ashok-style.jpg",
+    "active": "/images/ashok-active.jpg"
+  },
+  "company": {
+    "role": "CRM & Automation Expert",
+    "name": "rankmeetup.net",
+    "url": "https://rankmeetup.net",
+    "summary": "Architecting GoHighLevel (GHL) funnels, automated SMS/email nurture workflows, and AI-powered client acquisition pipelines."
+  },
+  "education": {
+    "degree": "BCA (6th Semester)",
+    "institution": "Chitwan College of Technology",
+    "university": "Tribhuvan University, Nepal",
+    "highlight": "Top Academic Performer • Nepal"
+  },
+  "hobbies": [
+    {
+      "title": "Gym & Fitness",
+      "detail": "Strength training and staying disciplined every day."
+    },
+    {
+      "title": "Outdoor Adventure",
+      "detail": "Paddleboarding, nature trails, and exploring Nepal."
+    },
+    {
+      "title": "AI & Automation",
+      "detail": "Building smart agent workflows and testing new web tech."
+    }
+  ],
+  "stats": [
+    {
+      "value": "GHL",
+      "label": "CRM Expert",
+      "detail": "Funnels, pipelines & follow-ups"
+    },
+    {
+      "value": "AI",
+      "label": "Automation Expert",
+      "detail": "We automate your website & leads"
+    },
+    {
+      "value": "NP",
+      "label": "BCA 6th Sem",
+      "detail": "Tribhuvan University, Nepal"
+    },
+    {
+      "value": "Edge",
+      "label": "DNS & Cloudflare",
+      "detail": "Fast global edge hosting"
+    }
+  ]
+}
