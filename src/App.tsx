@@ -519,10 +519,21 @@ export function App() {
           <span>
             © {CURRENT_YEAR} {profile.name} • {profile.domain}
           </span>
-          <span className="inline-flex items-center gap-1.5 text-zinc-500">
-            <MapPin className="h-3.5 w-3.5 text-emerald-500/70" />
-            {profile.location}
-          </span>
+          <div className="flex flex-wrap items-center gap-4">
+            <a href="/privacy-policy" className="transition hover:text-emerald-400">
+              Privacy
+            </a>
+            <a href="/data-deletion" className="transition hover:text-emerald-400">
+              Data Deletion
+            </a>
+            <a href="/terms" className="transition hover:text-emerald-400">
+              Terms
+            </a>
+            <span className="inline-flex items-center gap-1.5 text-zinc-500">
+              <MapPin className="h-3.5 w-3.5 text-emerald-500/70" />
+              {profile.location}
+            </span>
+          </div>
         </footer>
       </div>
     </div>
